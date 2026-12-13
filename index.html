@@ -48,7 +48,6 @@ a{color:var(--gold2)}
 #gate.open .seal{opacity:0;transform:scale(.6)}
 #gate.open .card{transform:translateY(-58%)}
 .gate-in .btn{animation:pulse 2s ease-in-out infinite}
-.gate-sub{color:var(--gold);font:500 15px "Cormorant Garamond",serif;letter-spacing:.04em}
 .env{cursor:pointer}
 .env .seal::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(120deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:250% 100%;animation:shine 3.2s ease-in-out infinite}
 @keyframes shine{0%,40%{background-position:130% 0}100%{background-position:-30% 0}}
@@ -66,7 +65,6 @@ a{color:var(--gold2)}
       <div class="seal"><b>T&amp;A</b></div>
     </div>
     <button class="btn solid" id="openBtn" type="button">Open invitation</button>
-    <small class="gate-sub">Tayyab &amp; Afifa · January 2027</small>
   </div>
 </div>
 <canvas id="sky" aria-hidden="true"></canvas>
@@ -213,10 +211,8 @@ a{color:var(--gold2)}
 .dua h2{color:var(--bg);font-size:clamp(32px,5.5vw,46px)}
 .dua p{margin:0;font-size:17px;color:#5a2a32}
 .dua .hosts{font:28px "Great Vibes",cursive;color:#7a1a2c}
-.dua .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:6px}
 .dua .btn{border-color:#7a1a2c;color:#7a1a2c}
 .dua .btn.solid,.dua .btn:hover{background:#7a1a2c;color:var(--ivory)}
-#copy{display:none}.js #copy{display:inline-flex}#note{min-height:22px;font-size:14px;color:#7a1a2c}
 </style>
 <section class="dua">
   <div class="wrap">
@@ -225,11 +221,6 @@ a{color:var(--gold2)}
     <h2 class="rv">Your presence is our joy</h2>
     <p>Your duas and your company mean more to us than any gift. Please join us and make these days even more special.</p>
     <div class="hosts">With love, Mr. &amp; Mrs. Obedullah Khan and family</div>
-    <div class="row rv">
-      <a class="btn solid" id="wa" href="https://wa.me/?text=Bismillah%20%E2%9D%A4%0A%0AYou%20are%20warmly%20invited%20to%20the%20wedding%20of%0A%2ATayyab%20Khan%2A%0AS%2Fo%20Mr.%20%26%20Mrs.%20Obedullah%20Khan%0Awith%0A%2AAfifa%20Khan%2A%0AD%2Fo%20Mr.%20%26%20Mrs.%20Shakeel%20Ahmed%0A%0A%E2%80%A2%20%2ANikah%3A%2A%20Monday%2C%2025%20Jan%202027%2C%20after%20Zuhr%20prayer%2C%20Kaneri%2C%20Post%20Mahul%2C%20Azamgarh%0A%E2%80%A2%20%2AWalima%3A%2A%20Tuesday%2C%2026%20Jan%202027%2C%2012%20noon%2C%20Korraghatampur%2C%20Post%20Mahul%2C%20Azamgarh%0A%E2%80%A2%20%2AReception%2FWalima%3A%2A%20Wednesday%2C%203%20Feb%202027%2C%207%20pm%20to%2011%20pm%2C%20Nadir%20Mandap%20Decorator%2C%20Hall%20No.%201%2C%20Opp.%20BEST%20Quarters%2C%20Behind%20Samna%20Nagar%2C%20Near%20Bus%20Depot%20Gate%20No.%208%2C%20Malwani%2C%20Malad%20West%2C%20Mumbai%0A%0AYour%20presence%20and%20duas%20are%20our%20greatest%20gift." target="_blank" rel="noopener">Share on WhatsApp</a>
-      <button class="btn" id="copy" type="button">Copy invitation text</button>
-    </div>
-    <div id="note" aria-live="polite"></div>
   </div>
 </section>
 
@@ -242,12 +233,6 @@ footer b{display:block;font:40px "Great Vibes",cursive;color:var(--gold2);font-w
 <script>
 {
 
-const txt="Bismillah ❤\n\nYou are warmly invited to the wedding of\n*Tayyab Khan*\nS/o Mr. & Mrs. Obedullah Khan\nwith\n*Afifa Khan*\nD/o Mr. & Mrs. Shakeel Ahmed\n\n• *Nikah:* Monday, 25 Jan 2027, after Zuhr prayer, Kaneri, Post Mahul, Azamgarh\n• *Walima:* Tuesday, 26 Jan 2027, 12 noon, Korraghatampur, Post Mahul, Azamgarh\n• *Reception/Walima:* Wednesday, 3 Feb 2027, 7 pm to 11 pm, Nadir Mandap Decorator, Hall No. 1, Opp. BEST Quarters, Behind Samna Nagar, Near Bus Depot Gate No. 8, Malwani, Malad West, Mumbai\n\nYour presence and duas are our greatest gift.";
-const note=document.getElementById('note');
-document.getElementById('copy').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText(txt);note.textContent='Copied. Paste it anywhere you like.'}
- catch(e){note.textContent='Copy was blocked here. Use the WhatsApp button instead.'}
-});
 
 const target=new Date(2027,0,25,0,0,0).getTime();
 const el=k=>document.getElementById(k);
