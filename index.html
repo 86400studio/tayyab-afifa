@@ -25,6 +25,7 @@ a{color:var(--gold2)}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
 .ph{display:inline-block;padding:1px 10px;border:2px dashed #ff5c7a;border-radius:8px;background:rgba(255,92,122,.18);color:#ffd2da;font-style:normal;animation:blink 1.6s ease-in-out infinite}
 @keyframes blink{50%{background:rgba(255,92,122,.4)}}
+.cap{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:.86em;margin-right:.05em}
 #sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -39,11 +40,11 @@ a{color:var(--gold2)}
 .env{position:relative;width:min(84vw,380px);aspect-ratio:3/2;perspective:900px}
 .env .back{position:absolute;inset:0;background:#7a1a2c;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
 .env .card{position:absolute;left:6%;right:6%;top:8%;bottom:8%;background:var(--ivory);border-radius:4px;display:grid;place-items:start center;padding-top:7%;box-shadow:inset 0 0 0 6px var(--ivory),inset 0 0 0 7px var(--gold);color:var(--bg);transition:transform 1s .55s cubic-bezier(.2,.8,.2,1);z-index:1}
-.env .card span{font:44px "Great Vibes",cursive}
+.env .card span{font:italic 500 40px "Cormorant Garamond",Georgia,serif;letter-spacing:.04em}
 .env .front{position:absolute;inset:0;z-index:2;background:linear-gradient(160deg,#8b2236,#6a1224);clip-path:polygon(0 0,50% 64%,100% 0,100% 100%,0 100%);border-radius:6px}
 .env .flap{position:absolute;left:0;right:0;top:0;height:64%;z-index:3;background:linear-gradient(180deg,#9a2a3f,#7a1a2c);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s cubic-bezier(.4,0,.2,1),z-index 0s .4s}
 .env .seal{position:absolute;left:50%;top:64%;translate:-50% -50%;z-index:4;width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--gold) 55%,#9c7428);display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.4),inset 0 0 0 4px rgba(255,255,255,.18);transition:opacity .4s,transform .4s}
-.env .seal b{font:27px "Great Vibes",cursive;color:var(--deep);font-weight:400}
+.env .seal b{font:italic 600 24px "Cormorant Garamond",Georgia,serif;color:var(--deep);font-weight:400}
 #gate.open .flap{transform:rotateX(180deg);z-index:0}
 #gate.open .seal{opacity:0;transform:scale(.6)}
 #gate.open .card{transform:translateY(-58%)}
@@ -127,7 +128,7 @@ a{color:var(--gold2)}
         <div class="groom">Tayyab Khan</div>
         <p class="par">Son of Mr. &amp; Mrs. Obedullah Khan</p>
         <div class="weds">weds</div>
-        <div class="groom">Afifa Khan</div>
+        <div class="groom"><span class="cap">A</span>fifa Khan</div>
         <p class="par">Daughter of Mr. &amp; Mrs. Shakeel Ahmed</p>
       </div>
     </div>
@@ -228,7 +229,7 @@ a{color:var(--gold2)}
 footer{padding:36px 20px 44px;text-align:center;color:var(--mute);font-size:14px;background:var(--deep)}
 footer b{display:block;font:40px "Great Vibes",cursive;color:var(--gold2);font-weight:400;margin-bottom:4px}
 </style>
-<footer><b>Tayyab &amp; Afifa</b>25 January · 26 January · 3 February 2027</footer>
+<footer><b>Tayyab &amp; <span class="cap">A</span>fifa</b>25 January · 26 January · 3 February 2027</footer>
 
 <script>
 {
